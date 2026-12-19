@@ -1,0 +1,17 @@
+[browser]
+gatherUsageStats = false
+
+[server]
+maxUploadSize = 2
+enableXsrfProtection = true
+enableCORS = true
+
+[theme]
+# Static non-secret baseline (light blue). Per-session Light/Dark toggle is
+# applied safely via CSS variables in core/theme.py (never global st._config).
+base = "light"
+primaryColor = "#1D4ED8"
+backgroundColor = "#F4F7FB"
+secondaryBackgroundColor = "#EAF0F8"
+textColor = "#0F1F38"
+font = "sans serif"
